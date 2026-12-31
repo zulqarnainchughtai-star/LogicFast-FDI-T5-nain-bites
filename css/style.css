@@ -49,8 +49,13 @@
     background-color: var(--bg);
 }
 
+h1, h2, h3 {
+    font-family: 'Times New Roman', Times, serif;
+}
 
-
+p {
+    line-height: 1.5;
+}
 
 
 
@@ -182,7 +187,6 @@ header {
     display: flex;
     flex-direction: column;
 
-    font-family: 'Times New Roman', Times, serif;
     font-size: var(--heading-size);
 }
 
@@ -195,7 +199,6 @@ header {
     color: var(--text);
     width: 220px;
 
-    line-height: 1.5;
 }
 
 #home img {
@@ -261,7 +264,6 @@ main > section {
 }
 
 main > section h2 {
-    font-family: 'Times New Roman', Times, serif;
     font-size: var(--section-heading);
     color: var(--brown);
     
@@ -344,22 +346,31 @@ main > section .sec-content {
     flex-direction: column;
 
     border: 1px solid var(--accent);
-    border-radius: 8px;
+    border-radius: 10px;
 
     overflow: hidden;
 }
 
 .card-content {
     display: flex;
-    flex: 1;
     flex-direction: column;
+    gap: var(--small-space);
 
     padding: var(--medium-space);
 }
 
+.card-content h3 {
+    font-size: 20px;
+}
+
 .card-bottom {
     margin-top: auto;
-    padding-top: var(--medium-space);
+    padding-top: var(--small-space);
+}
+
+.card-bottom p {
+    color: var(--accent);
+    font-weight: bold;
 }
 
 
