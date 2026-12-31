@@ -384,14 +384,22 @@ main > section .sec-content {
 /*================================*/
 
 #hours ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
     list-style: none;
-    padding: 0;
     max-width: 500px;
+
+    background-color: var(--peach);
+    padding: var(--medium-space) 22px;
+
+    border-radius: 15px;
 }
 
 #hours li {
-    padding: 12px 0;
-    border-bottom: 1px solid var(--accent);
+    padding-bottom: 5px;
+    border-bottom: 1px solid var(--bg);
 }
 
 
