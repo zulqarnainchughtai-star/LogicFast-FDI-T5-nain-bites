@@ -383,7 +383,7 @@ main > section .sec-content {
 /* 7. Opening Hours */
 /*================================*/
 
-#hours ul {
+.open-hours {
     display: flex;
     flex-direction: column;
     gap: 10px;
@@ -413,15 +413,72 @@ main > section .sec-content {
 /*================================*/
 
 footer {
-    margin-top: 50px;
 
-    padding: var(--large-space);
+    padding: 0 var(--page-padding);
+    padding-bottom: 30px;
+    margin-top: var(--page-padding);
+
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+
+    align-items: center;
+    justify-content: center;
 
     background-color: var(--primary);
-    color: var(--neutral);
-
-    text-align: center;
+    color: var(--bg);
 }
+
+
+footer .details {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+footer .f_heading {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+footer .f_desc, .f_explore-nav, .f-contact, .copyright{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    align-items: center;
+    justify-content: center;
+}
+
+footer .f_logo {
+    background-color: var(--bg);
+
+    margin: 20px 0px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+
+footer .f_explore-nav .f_nav-menu a {
+    text-decoration: none;
+    color: var(--bg);
+}
+
+footer .f_explore-nav .f_nav-menu {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+footer .copyright p {
+    font-size: 10px;
+}
+
+
+
+
+
+
 
 
 /* 9. Tablet Styling */
