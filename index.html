@@ -1,7 +1,8 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <!-- Page settings and title -->
+    <!-- Basic page settings -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -9,7 +10,6 @@
 
     <!-- Main stylesheet -->
     <link rel="stylesheet" href="css/style.css">
-
 </head>
 <body>
 
@@ -21,33 +21,28 @@
             <img src="images/logo.png" alt="Nain Bites Logo">
         </a>
 
-        <!-- Hamberger menu for mobile view -->
+        <!-- Mobile navigation toggle -->
         <input type="checkbox" id="menu-toggle">
 
-        <label for="menu-toggle" class="hamburger">
+        <label for="menu-toggle" class="hamburger" aria-label="Toggle navigation">
             <span></span>
             <span></span>
             <span></span>
         </label>
 
-        <!-- Links to the main sections -->
+        <!-- Main navigation links -->
         <nav class="nav-menu">
-                <a href="#home">Home</a>
-                <a href="#about">About</a>
-                <a href="#menu">Menu</a>
-                <a href="#hours">Hours</a>
-                <a class="order-button" href="#menu">Order Now</a>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#hours">Hours</a>
+            <a class="order-button" href="#menu">Order Now</a>
         </nav>
 
     </header>
 
-
-
-    <!-- Area for main content of the page -->
+    <!-- Main website content -->
     <main>
-
-
-
 
         <!-- Welcome section -->
         <section id="home">
@@ -66,23 +61,19 @@
                 </p>
 
                 <a href="#menu" class="hero-button">Explore Our Menu &rarr;</a>
-            
+
             </div>
 
             <img src="images/menu/hero-img.png" alt="A delicious meal served at Nain Bites">
 
         </section>
 
-
-
-
-
-        <!-- A little introduction to our restaurant -->
+        <!-- About the restaurant -->
         <section id="about">
 
-            <img 
-                src="images/about/about_img.jpeg" 
-                alt="Dining Image"
+            <img
+                src="images/about/about_img.jpeg"
+                alt="A welcoming restaurant dining area"
                 class="din-img">
 
             <div class="about-data">
@@ -100,12 +91,14 @@
                     </p>
 
                     <p>
-                        At NAIN BITES we serve fresh, flavourful meals made with love. From crispy pizzas to rich pastas, every dish is crafted to make your day a little better.
+                        At NAIN BITES, we serve fresh, flavourful meals made with love.
+                        From crispy pizzas to rich pastas, every dish is crafted
+                        to make your day a little better.
                     </p>
 
-                    <img 
-                        src="images/about/about_icons.png" 
-                        alt="Responsibities image"
+                    <img
+                        src="images/about/about_icons.png"
+                        alt="Restaurant values and features"
                         class="res-img">
 
                 </div>
@@ -114,9 +107,7 @@
 
         </section>
 
-
-
-        <!-- Our six featured dishes -->
+        <!-- Featured menu dishes -->
         <section id="menu">
 
             <p class="sec-name">— OUR MENU —</p>
@@ -125,12 +116,10 @@
 
                 <h2>Popular Dishes</h2>
 
-                <!-- This grid holds all the menu cards -->
                 <div class="menu-grid">
 
                     <!-- Pizza card -->
                     <article class="menu-card">
-
                         <img src="images/menu/pizza.webp" alt="Nain Special Pizza">
 
                         <div class="card-content">
@@ -141,12 +130,10 @@
                                 <p class="price">Rs. 1,450</p>
                             </div>
                         </div>
-
                     </article>
 
                     <!-- Pasta card -->
                     <article class="menu-card">
-
                         <img src="images/menu/pasta.webp" alt="Creamy Alfredo Pasta">
 
                         <div class="card-content">
@@ -157,12 +144,10 @@
                                 <p class="price">Rs. 1,100</p>
                             </div>
                         </div>
-
                     </article>
 
                     <!-- Steak card -->
                     <article class="menu-card">
-
                         <img src="images/menu/steak.webp" alt="Smoky Grilled Steak">
 
                         <div class="card-content">
@@ -173,12 +158,10 @@
                                 <p class="price">Rs. 1,850</p>
                             </div>
                         </div>
-
                     </article>
 
                     <!-- Burger card -->
                     <article class="menu-card">
-
                         <img src="images/menu/burger.webp" alt="Classic Smash Burger">
 
                         <div class="card-content">
@@ -189,12 +172,10 @@
                                 <p class="price">Rs. 950</p>
                             </div>
                         </div>
-
                     </article>
 
                     <!-- Fries card -->
                     <article class="menu-card">
-
                         <img src="images/menu/fries.webp" alt="Loaded Cheese Fries">
 
                         <div class="card-content">
@@ -205,12 +186,10 @@
                                 <p class="price">Rs. 650</p>
                             </div>
                         </div>
-
                     </article>
 
                     <!-- Dessert card -->
                     <article class="menu-card">
-
                         <img src="images/menu/dessert.webp" alt="Chocolate Lava Cake">
 
                         <div class="card-content">
@@ -221,7 +200,6 @@
                                 <p class="price">Rs. 750</p>
                             </div>
                         </div>
-                        
                     </article>
 
                 </div>
@@ -237,7 +215,8 @@
             <h2>Our Opening Hours</h2>
 
             <p>
-                Walk-ins are always welcome, and table reservation are held for 15 minutes past the booked time.
+                Walk-ins are always welcome, and table reservations are held
+                for 15 minutes past the booked time.
             </p>
 
             <ul class="open-hours">
@@ -245,7 +224,7 @@
                 <li>Saturday: 01:00 PM - 11:00 PM</li>
                 <li>Sunday: 02:00 PM - 09:00 PM</li>
             </ul>
-            
+
         </section>
 
     </main>
@@ -255,80 +234,62 @@
 
         <div class="details">
 
+            <!-- Restaurant introduction -->
             <div class="f_desc">
 
                 <div class="f_logo">
-
                     <a href="#home" class="logo">
                         <img src="images/logo.png" alt="Nain Bites Logo">
                     </a>
-
                 </div>
 
-                <p class="f_heading">
-                    Food. Flavour. Happiness.
-                </p>
+                <p class="f_heading">Food. Flavour. Happiness.</p>
 
                 <p>
-                    Fresh ingredients, warm hospitality, and memorable dining experience crafted for every table.
+                    Fresh ingredients, warm hospitality, and memorable
+                    dining experiences crafted for every table.
                 </p>
 
             </div>
 
+            <!-- Footer navigation -->
             <div class="f_explore-nav">
 
-                <p class="f_heading">
-                    Explore
-                </p>
+                <p class="f_heading">Explore</p>
 
-                <!-- Links to the main sections -->
                 <nav class="f_nav-menu">
-
                     <a href="#home">Home</a>
                     <a href="#about">About</a>
                     <a href="#menu">Menu</a>
                     <a href="#hours">Hours</a>
-                    <a class="order-button" href="#order">Order Now</a>
-
+                    <a href="#menu">Order Now</a>
                 </nav>
 
             </div>
 
+            <!-- Contact information -->
             <div class="f-contact">
 
-                <p class="f_heading">
-                    Contact Details
-                </p>
+                <p class="f_heading">Contact Details</p>
 
                 <div class="f-contact-info">
-
-                    <p class="f-contact-mail">
-                        Email: hello@nainbites.xyz
-                    </p>
-
-                    <p class="f-contact-phone">
-                        Phone: +923XXXXXXXXX
-                    </p>
-
+                    <p>Email: hello@nainbites.xyz</p>
+                    <p>Phone: +923XXXXXXXXX</p>
                 </div>
-                
 
             </div>
 
         </div>
 
+        <!-- Copyright information -->
         <div class="copyright">
 
-            <p>
-                &copy; 2026 NAIN BITES. All rights reserved.
-            </p>
+            <p>&copy; 2026 NAIN BITES. All rights reserved.</p>
 
-            <p>
-                Freshly crafted daily. Dine-in & Takeaway
-            </p>
+            <p>Freshly crafted daily. Dine-in & Takeaway</p>
 
         </div>
- 
+
     </footer>
 
 </body>
