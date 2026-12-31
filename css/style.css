@@ -4,9 +4,16 @@
 :root {
 
     /* Website colours */
-    --primary: #6B3410;
-    --accent: #B94F0A;
-    --neutral: #FFF5EB;
+    --bg:#FFF5EB;        /* 60% - Poora background */
+    --peach:#FDEBD7;     /* 20% - Sections, highlights */
+    --primary:#4A2310;   /* 10% - Headings, Logo, Footer */
+    --brown:#6B3410;     /* 5% - Sub-headings, icons */
+    --accent:#E8640A;    /* 3% - Sirf Buttons + Price */
+    --text:#2B1A10;      /* 2% - Body text */
+    --muted:#7A6555;
+    --white:#FFFFFF;
+
+
 
     /* Website font */
     --font: Arial, Helvetica, sans-serif;
@@ -31,20 +38,20 @@
 
 * {
     box-sizing: border-box;
-}
 
-body {
     margin: 0;
     padding: 0;
 
-    background-color: var(--neutral);
-    color: var(--primary);
-
     font-family: var(--font);
-    font-size: var(--body-size);
-
-    line-height: 1.6;
+    background-color: var(--bg);
 }
+
+
+
+
+
+
+
 
 
 /* 3. Header and Navigation */
@@ -52,63 +59,129 @@ body {
 
 header {
     display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: var(--small-space);
-
-    padding: var(--small-space) var(--page-padding);
-
-    background-color: var(--primary);
-    color: var(--neutral);
-
-    border-bottom: 1px solid var(--accent);
-}
-
-/* Restaurant name */
-header .branding {
-    display: flex;
     align-items: center;
-    gap: var(--medium-space);
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    padding: 25px 20px;
+
+    border-bottom: 1px solid #E8D4BD;
 }
 
+/* Restaurant logo */
 .logo img {
-    width: 65px;
+    display: block;
+    width: 115px;
     object-fit: contain;
 }
 
-header .branding p {
-    font-size: 24px;
-    font-weight: bold;
+
+#menu-toggle {
+    display: none;
 }
 
-/* Navigation links */
-nav {
-    width: 100%;
-}
-
-nav ul {
+/* Hamburger menu */
+.hamburger {
     display: flex;
-    flex-wrap: wrap;
-    gap: var(--small-space);
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 
-    margin: 0;
-    padding: 0;
+    gap: 5px;
 
-    list-style: none;
+    width: 44px;
+    height: 44px;
+
+    cursor: pointer;
 }
 
-nav a {
+.hamburger span {
+    display: block;
 
-    color: var(--neutral);
+    width: 25px;
+    height: 3px;
 
-    font-size: var(--nav-size);
-    text-decoration: none;
+    border-radius: 3px;
+    background-color: var(--primary);
+}
+
+/* Mobile navigation */
+.nav-menu {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+    
+    gap: 18px;
+
+    width: 100%;
+    padding: 30px 0;
+}
+
+.nav-menu a {
+    color: var(--primary);
+
+    font-size: 18px;
     font-weight: bold;
+
+    text-decoration: none;
+
+    width: 100%;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #E8D4BD;
 }
 
-nav a:hover {
-    text-decoration: underline;
+/* Show navigation when hamburger is clicked */
+#menu-toggle:checked ~ .nav-menu {
+    display: flex;
 }
+
+/* Order button */
+.nav-menu .order-button {
+    width: 135px;
+    padding: 10px 20px;
+    border-radius: 20px;
+
+    color: white;
+    background-color: var(--accent);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 /* 4. Hero Section */
