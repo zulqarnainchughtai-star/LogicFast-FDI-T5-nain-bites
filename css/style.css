@@ -25,11 +25,12 @@
     --nav-size: 15px;
 
     /* Mobile spacing */
+    --section-padding: 30px;
+    --page-padding: 25px;
+
     --small-space: 10px;
     --medium-space: 16px;
     --large-space: 24px;
-    --section-padding: 32px;
-    --page-padding: 25px;
 }
 
 
@@ -52,8 +53,6 @@
 
 
 
-
-
 /* 3. Header and Navigation */
 /*================================*/
 
@@ -63,9 +62,8 @@ header {
     justify-content: space-between;
     flex-wrap: wrap;
 
-    padding: 25px 20px;
+    padding: var(--section-padding) var(--page-padding);
 
-    border-bottom: 1px solid #E8D4BD;
 }
 
 /* Restaurant logo */
@@ -120,6 +118,7 @@ header {
 }
 
 .nav-menu a {
+
     color: var(--primary);
 
     font-size: 18px;
@@ -157,58 +156,61 @@ header {
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 /* 4. Hero Section */
 /*================================*/
 
 #home {
-    background-color: var(--primary);
-    color: var(--neutral);
+    margin: 0;
+    padding: 0;
 
-    padding-bottom: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
 }
 
-/* Main heading */
-#home h1 {
-    max-width: 750px;
+#home .wc-text {
+    padding: var(--section-padding) var(--page-padding);
+    padding-top: 0;
 
-    margin-bottom: var(--large-space);
+    position: absolute;
+    background: none;
 
-    font-size: var(--heading-size);
-    line-height: 1.2;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
 }
 
-/* Hero description */
-#home p {
-    max-width: 600px;
-    margin-bottom: var(--large-space);
-    font-size: 18px;
+#home .wc-text .welcome-text {
+    color: var(--accent);
+
+    font-size: 12px;
+    font-weight: bold;
+}
+
+#home .wc-text h1 {
+    display: flex;
+    flex-direction: column;
+}
+#home .wc-text h1 span {
+    color: var(--accent);
+}
+
+#home .wc-text .desc {
+    background: none;
+    color: var(--text);
+    width: 240px;
+
+    line-height: 1.5;
+}
+
+#home img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+
+    background: none;
+
+    margin-top: 200px;
 }
 
 /*Menu button styling */
@@ -224,7 +226,7 @@ header {
     border-radius: 5px;
 
     background-color: var(--accent);
-    color: var(--neutral);
+    color: var(--bg);
 
     font-size: 16px;
     font-weight: bold;
@@ -236,18 +238,32 @@ header {
 }
 
 
+
+
+
+
+
+
+
 /* 5. Other Sections */
 /*================================*/
 
 main > section {
-    padding-top: var(--section-padding);
-    padding-left: var(--page-padding);
-    padding-right: var(--page-padding);
+    padding: var(--section-padding) var(--page-padding);
+    padding-bottom: 0;
 }
 
 main > section h2 {
     font-size: var(--section-heading);
 }
+
+
+
+
+
+
+
+
 
 
 
