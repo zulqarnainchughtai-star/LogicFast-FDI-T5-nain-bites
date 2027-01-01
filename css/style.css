@@ -432,9 +432,20 @@ footer .copyright p {
 }
 
 
+/* 10. Keyboard Accessibility */
+/*================================*/
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 4px;
+    border-radius: 4px;
+}
 
 
-/* 10. Tablet Styling */
+
+/* 11. Tablet Styling */
 /*================================*/
 
 @media (min-width: 481px) {
@@ -504,7 +515,7 @@ footer .copyright p {
 }
 
 
-/* 11. Desktop Styling */
+/* 12. Desktop Styling */
 /*================================*/
 
 @media (min-width: 769px) {
