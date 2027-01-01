@@ -107,10 +107,11 @@ LogicFast-FDI-T5-nain-bites/
 │   └── recording.mp4
 │
 ├── screenshots/
-│   ├── iPad Mini.png
-│   ├── iPhone 16 Pro Max.png
-│   └── Nest Hub Max.png
-│
+│   ├── table.png
+│   ├── mobile.png
+│   ├── desktop.png
+│   ├── before-task-5.png
+│   └── after-task-5.png
 ├── index.html
 ├── README.md
 └── SUBMISSION-NOTE.md
