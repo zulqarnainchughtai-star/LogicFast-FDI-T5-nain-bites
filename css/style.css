@@ -415,9 +415,23 @@ footer .f_nav-menu a {
     text-decoration: none;
 }
 
+
+.f-contact-info a {
+    color: inherit;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.f-contact-info a:hover {
+    color: var(--accent);
+}
+
+
 footer .copyright p {
     font-size: 10px;
 }
+
+
 
 
 /* 10. Tablet Styling */
